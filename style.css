@@ -1,0 +1,33 @@
+table {
+    border-collapse: collapse;
+    margin: auto;
+    width:25%; 
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 2px; 
+    text-align: center; 
+    white-space: nowrap; 
+}
+
+th {
+    background-color: yellow;
+    font-size: 10px;
+}
+
+td {
+    font-size: 10px; 
+}
+
+.home {
+    background-color: pink;
+    font-weight: bold;
+    text-align: center;
+    width: 20%; 
+    padding: 12px;
+}
+.time {
+    background-color: #d3d3d3;
+    text-align: center;
+}
